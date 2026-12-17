@@ -17,6 +17,9 @@ for checking if configuration is set with account
 git config --global user.email "mailid"
 git config --global user.name "name"
 
+git init 
+for initializing 
+
 git add demo.txt      
 for tracking the file
 
@@ -24,3 +27,18 @@ git add .
 for tracking the entire folder/repository
 
 git status 
+for checking status
+
+git commit -m "Messege for commitment"
+for adding commit messege, it saves changes locally
+
+git push -u origin main
+for pushing to github
+
+git remote add origin https://github.com/famil44/demo.git
+git branch -M main
+git push -u origin main
+
+demo.git above is the repository name,these 3 lines connect to github and push
+  our program to github
+
