@@ -71,3 +71,8 @@ for creating and switching branch in one step
 
 git push -u origin branch_name
 for pushing into the new branch
+
+
+git merge new 
+
+git push origin main
