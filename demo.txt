@@ -54,3 +54,16 @@ git push origin main
 
 git pull origin main
 for pulling latest update from github(remote) to vscode(local)
+
+
+git branch 
+for listing all branches
+
+git branch branch_name
+for creating branch
+
+git switch branch_name
+for switching to other branch
+
+git switch -c branch_name
+for creating and switching branch in one step
