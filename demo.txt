@@ -67,3 +67,7 @@ for switching to other branch
 
 git switch -c branch_name
 for creating and switching branch in one step
+
+
+git push -u origin branch_name
+for pushing into the new branch
