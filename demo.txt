@@ -42,3 +42,15 @@ git push -u origin main
 demo.git above is the repository name,these 3 lines connect to github and push
   our program to github
 
+
+
+if we did some edit in our code,
+first add,then commit, then push, code:
+
+git add .
+git commit -m "Messege"
+git push origin main
+
+
+git pull origin main
+for pulling latest update from github(remote) to vscode(local)
